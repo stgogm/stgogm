@@ -1,7 +1,7 @@
 <div align="center">
 	<div>
-		<a href="https://raw.githubusercontent.com/stgogm/stgogm/master/header.svg">
-			<img src="header.svg" width="800" height="300" />
+		<a href="https://stgogm.dev">
+			<img alt="Santiago Marín — Design Engineer" src="header.svg" width="1200" height="360" />
 		</a>
 	</div>
 	<hr />

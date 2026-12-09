@@ -1,84 +1,119 @@
-<svg fill="none" viewBox="0 0 800 300" width="800" height="300" xmlns="http://www.w3.org/2000/svg">
-	<foreignObject width="100%" height="100%">
-		<div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;">
-			<style>
-				section {
-				  background: #282c34;
-				  font-size: 16px;
-				  font-family: monospace;
-				  height: 100%;
-				  width: 100%;
-				  display: flex;
-				  justify-content: center;
-				  align-items: center;
-				  color: #e4bb68;
-				}
-				
-				.string {
-				  display: flex;
-				  flex-direction: column;
-				  text-align: center;
-				  animation: move 4s infinite;
-				}
-				
-				.greeting {
-				  position: relative;
-				  top: 1.75em;
-				}
-				
-				.en {
-				  color: #fa8231;
-					animation: fade-out-in 4s infinite;
-				}
-				
-				.es {
-				  color: white;
-					animation: fade-in-out 4s infinite;
-					opacity: 0;
-				}
-				
-				@keyframes move {
-				  25% {
-				    transform: translatey(0em);
-				  }
-				  75% {
-				    transform: translatey(-3.45em);
-				  }
-				}
-				
-				@keyframes fade-out-in {
-				  25% {
-						opacity: 1;
-				  }
-					75% {
-						opacity: 0;
-					}
-					100% {
-						opacity: 1;
-					}
-				}
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 360"
+  width="1200"
+  height="360"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">Santiago Marín — Design Engineer</title>
+  <desc
+    id="description"
+  >An animated space-inspired profile header connecting data, APIs, interfaces, and delivery.</desc>
+  <defs>
+    <radialGradient id="violetNebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8d54ff" stop-opacity=".42" />
+      <stop offset=".45" stop-color="#5328b5" stop-opacity=".18" />
+      <stop offset="1" stop-color="#05060b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanNebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00d2ef" stop-opacity=".3" />
+      <stop offset=".55" stop-color="#008ca8" stop-opacity=".1" />
+      <stop offset="1" stop-color="#05060b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="titleGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ffffff" />
+      <stop offset=".58" stop-color="#f4f7fb" />
+      <stop offset="1" stop-color="#a9cfff" />
+    </linearGradient>
+    <linearGradient id="ruleGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00d2ef" stop-opacity="0" />
+      <stop offset=".2" stop-color="#00d2ef" />
+      <stop offset=".72" stop-color="#8d54ff" />
+      <stop offset="1" stop-color="#8d54ff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="360" rx="20" />
+    </clipPath>
+    <style>
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; text-transform: uppercase; }
+      .display { font-family: Michroma, "Arial Black", Arial, sans-serif; font-weight: 800; letter-spacing: 2px; }
+      .star { animation: twinkle 4s ease-in-out infinite; }
+      .star:nth-of-type(3n) { animation-delay: -1.3s; animation-duration: 5.7s; }
+      .star:nth-of-type(4n) { animation-delay: -2.7s; animation-duration: 3.1s; }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; }
+      .scan { animation: scan 7s linear infinite; }
+      .status { animation: status 2.5s ease-in-out infinite; }
+      @keyframes twinkle { 0%, 100% { opacity: .2; } 50% { opacity: .95; } }
+      @keyframes pulse { 0%, 100% { opacity: .42; } 50% { opacity: 1; } }
+      @keyframes scan { 0% { transform: translateX(-700px); opacity: 0; } 15%, 85% { opacity: .55; } 100% { transform: translateX(150px); opacity: 0; } }
+      @keyframes status { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .star, .pulse, .scan, .status { animation: none; } }
+    </style>
+  </defs>
 
-				@keyframes fade-in-out {
-				  25% {
-						opacity: 0;
-				  }
-					75% {
-						opacity: 1;
-					}
-					100% {
-						opacity: 0;
-					}
-				}
-			</style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="#05060b" />
+    <ellipse class="pulse" cx="280" cy="210" rx="390" ry="270" fill="url(#violetNebula)">
+      <animate attributeName="cx" values="250;330;250" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="220;170;220" dur="11s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse class="pulse" cx="950" cy="125" rx="350" ry="240" fill="url(#cyanNebula)">
+      <animate attributeName="cx" values="980;910;980" dur="16s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="110;165;110" dur="13s" repeatCount="indefinite" />
+    </ellipse>
 
-			<section>
-				<p>console<span style="color:white;">.</span><span style="color:#61afef;">log</span>(</p>
-				<div class="string">
-				  <p class="greeting en">"Hello World!"</p>
-				  <p class="greeting es">"¡Hola Mundo!"</p> 
-				</div>
-				<p class="closure">);</p>
-			</section>
-		</div>
-	</foreignObject>
+    <g fill="#f4f7fb">
+      <circle class="star" cx="70" cy="67" r="1.2" /><circle class="star" cx="126" cy="291" r=".9" />
+      <circle class="star" cx="201" cy="42" r=".7" /><circle class="star" cx="252" cy="316" r="1.1" />
+      <circle class="star" cx="333" cy="70" r=".8" /><circle class="star" cx="409" cy="305" r=".7" />
+      <circle class="star" cx="472" cy="35" r="1.1" /><circle class="star" cx="538" cy="326" r=".8" />
+      <circle class="star" cx="667" cy="47" r=".8" /><circle class="star" cx="731" cy="309" r="1.2" />
+      <circle class="star" cx="801" cy="74" r=".7" /><circle class="star" cx="884" cy="294" r=".9" />
+      <circle class="star" cx="972" cy="41" r="1.2" /><circle class="star" cx="1034" cy="320" r=".8" />
+      <circle class="star" cx="1134" cy="74" r=".9" />
+      <circle class="star" cx="94" cy="161" r=".7" /><circle class="star" cx="176" cy="118" r=".6" />
+      <circle class="star" cx="285" cy="241" r=".8" /><circle class="star" cx="378" cy="147" r=".6" />
+      <circle class="star" cx="462" cy="254" r=".7" /><circle class="star" cx="552" cy="103" r=".6" />
+      <circle class="star" cx="646" cy="278" r=".8" /><circle class="star" cx="756" cy="118" r=".7" />
+      <circle class="star" cx="846" cy="216" r=".6" /><circle class="star" cx="928" cy="157" r=".8" />
+      <circle class="star" cx="1075" cy="238" r=".7" /><circle class="star" cx="1163" cy="187" r=".6" />
+    </g>
+
+    <rect class="scan" x="760" y="0" width="620" height="360" fill="url(#cyanNebula)" opacity=".12" />
+
+    <g text-anchor="middle">
+      <text
+        class="mono"
+        x="600"
+        y="91"
+        fill="#9ab2ca"
+        font-size="12"
+        letter-spacing="6"
+      >DESIGN ENGINEER, TECH LEAD, ARCHITECT</text>
+      <text class="display" x="600" y="169" fill="url(#titleGradient)" font-size="55" letter-spacing="1">
+        SANTIAGO MARÍN
+        <animate attributeName="opacity" values=".72;1;.72" dur="5s" repeatCount="indefinite" />
+      </text>
+      <text x="600" y="200" fill="#dce5ef" class="mono" font-size="15" letter-spacing="1">From idea to product.</text>
+
+      <g class="mono" fill="#9ab2ca" font-size="11" letter-spacing="1.6">
+        <text x="450" y="272">MOBILE + WEB</text>
+        <text x="600" y="272">BACKEND</text>
+        <text x="735" y="272">DESIGN</text>
+      </g>
+    </g>
+
+    <text x="45" y="337" fill="#73869b" class="mono" font-size="9" letter-spacing="1.5">STGOGM / FULL SURFACE</text>
+    <g class="mono" font-size="9" letter-spacing="1.4" text-anchor="end">
+      <text x="1155" y="337" fill="#73869b">OPEN TO THOUGHTFUL CONVERSATIONS</text>
+    </g>
+  </g>
 </svg>

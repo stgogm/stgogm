@@ -4,44 +4,52 @@
 			<img alt="Santiago Marín — Design Engineer" src="header.svg" width="1200" height="360" />
 		</a>
 	</div>
-	<hr />
-	<div>
-		Inspired by: <a href="https://github.com/sindresorhus/css-in-readme-like-wat">https://github.com/sindresorhus/css-in-readme-like-wat</a>
-		 - Original idea by: <a href="https://codepen.io/pokecoder/pen/YzxmMrz">https://codepen.io/pokecoder/pen/YzxmMrz</a>
-	</div>
 </div>
 
 <hr />
 
 <div align="center">
+	<a href="https://stgogm.dev">
+		<img alt="Website" src="https://img.shields.io/badge/stgogm.dev-05060B?style=for-the-badge&logoColor=white" />
+	</a>
+	&nbsp;
 	<a href="https://www.linkedin.com/in/stgogm">
-		<img alt="LinkedIn Profile" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
+		<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 	</a>
 	&nbsp;
-	<a href="https://stackoverflow.com/users/1970170/santiago-g-mar%C3%ADn">
-		<img alt="Stack Overflow Profile" src="https://img.shields.io/badge/stack%20overflow-FE7A16?logo=stack-overflow&logoColor=white&style=for-the-badge" />
+	<a href="https://github.com/stgogm">
+		<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 	</a>
 	&nbsp;
-	<a href="https://twitter.com/stgogm">
-		<img alt="Twitter Profile" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />
-	</a>
-	&nbsp;
-	<a href="https://dev.to/stgogm" target="_blank">
-		<img alt="DEV Community Profile" src="https://img.shields.io/badge/dev.to-%23000000.svg?&style=for-the-badge&logo=dev.to&logoColor=white" />
+	<a href="https://gitlab.com/stgogm">
+		<img alt="GitLab" src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
 	</a>
 </div>
+
 <div align="center">
-	<img alt="nodejs" src="https://img.shields.io/badge/node.js_-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white" />
+	<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 	&nbsp;
-	<img alt="typescript" src="https://img.shields.io/badge/typescript_-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white" />
+	<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 	&nbsp;
-	<img alt="nestjs" src="https://img.shields.io/badge/nestjs_-%23e0234e.svg?style=for-the-badge&logo=nestjs&logoColor=white" />
+	<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 	&nbsp;
-	<img alt="mongodb" src="https://img.shields.io/badge/mongodb_-%234db33d.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
+	<img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 	&nbsp;
-	<img alt="aws" src="https://img.shields.io/badge/Amazon_AWS-%23232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+	<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
 	&nbsp;
-	<img alt="vue" src="https://img.shields.io/badge/vue.js_-%2341b883.svg?style=for-the-badge&logo=vue.js&logoColor=white" />
+	<img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
 	&nbsp;
-	<img alt="react" src="https://img.shields.io/badge/react_-%2361DBFB.svg?style=for-the-badge&logo=react&logoColor=white" />
+	<img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
+	&nbsp;
+	<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+	&nbsp;
+	<img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+	&nbsp;
+	<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+	&nbsp;
+	<img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+	&nbsp;
+	<img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+	&nbsp;
+	<img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </div>
